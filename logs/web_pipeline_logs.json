@@ -1,0 +1,1715 @@
+[
+  {
+    "id": "c6aa31c0",
+    "timestamp": "2026-05-21T20:04:09.990057",
+    "filename": "2318_audio19.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 5.4,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "total_latency_ms": 61,
+    "status": "stt_failed"
+  },
+  {
+    "id": "9a0f403e",
+    "timestamp": "2026-05-21T20:04:39.194925",
+    "filename": "2318_audio13.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 6.38,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "total_latency_ms": 33,
+    "status": "stt_failed"
+  },
+  {
+    "id": "0cd7fc94",
+    "timestamp": "2026-05-21T20:04:55.990258",
+    "filename": "2318_audio19.wav",
+    "mode": "translate",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 5.4,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "total_latency_ms": 46,
+    "status": "stt_failed"
+  },
+  {
+    "id": "f5f8231e",
+    "timestamp": "2026-05-21T20:05:23.722402",
+    "filename": "2358_audio01_response.wav",
+    "mode": "translate",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 6.12,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "total_latency_ms": 46,
+    "status": "stt_failed"
+  },
+  {
+    "id": "36347fda",
+    "timestamp": "2026-05-21T20:09:11.845476",
+    "filename": "2318_audio19.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 5.4,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "total_latency_ms": 84,
+    "status": "stt_failed"
+  },
+  {
+    "id": "b61d42ad",
+    "timestamp": "2026-05-21T20:19:56.389338",
+    "filename": "2375_audio18.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 9.28,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "total_latency_ms": 53,
+    "status": "stt_failed"
+  },
+  {
+    "id": "3d1fea7e",
+    "timestamp": "2026-05-21T20:21:49.144369",
+    "filename": "2375_audio18.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 9.28,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "total_latency_ms": 70,
+    "status": "stt_failed"
+  },
+  {
+    "id": "b0e0684a",
+    "timestamp": "2026-05-21T20:22:04.422495",
+    "filename": "2375_audio18.wav",
+    "mode": "translate",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 9.28,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "total_latency_ms": 56,
+    "status": "stt_failed"
+  },
+  {
+    "id": "6e8cdfe8",
+    "timestamp": "2026-05-21T20:28:08.558992",
+    "filename": "2375_audio18.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Saya rasa terlalu mencari dengan persiapan umrah. Ada tip sederhana.",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 9.28,
+        "latency_ms": 2796,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "Saya rasa terlalu mencari dengan persiapan umrah. Ada tip sederhana.",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "Saya rasa terlalu mencari dengan persiapan umrah. Ada tip sederhana.",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 450,
+        "error": null
+      },
+      "llm": {
+        "status": "fallback",
+        "mode": "preserve",
+        "prompt": "You are a helpful, friendly multilingual voice assistant. The user has spoken to you and their speech has been transcribed. Respond conversationally and helpfully to what they said. Detected languages in their speech: Indonesian (100%).\n\nIMPORTANT: The user is code-switching (mixing languages). You MUST respond by mixing the same languages naturally, preserving the code-switching pattern. Match their language mixing style.\n\nUser said: \"Saya rasa terlalu mencari dengan persiapan umrah. Ada tip sederhana.\"\n\nYour response:",
+        "response": "[Fallback - No API Key] The user said: \"Saya rasa terlalu mencari dengan persiapan umrah. Ada tip sederhana.\". A code-switch-preserving response would be generated here with a valid Gemini API key.",
+        "latency_ms": 0,
+        "error": null
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/6e8cdfe8_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\6e8cdfe8_response.wav",
+        "latency_ms": 3059,
+        "error": null
+      }
+    },
+    "total_latency_ms": 6316,
+    "status": "success"
+  },
+  {
+    "id": "3ea74e81",
+    "timestamp": "2026-05-21T20:30:27.233661",
+    "filename": "2301_audio1.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 5.78,
+        "latency_ms": 2309,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 6,
+        "error": null
+      },
+      "llm": {
+        "status": "fallback",
+        "mode": "preserve",
+        "prompt": "You are a helpful, friendly multilingual voice assistant. The user has spoken to you and their speech has been transcribed. Respond conversationally and helpfully to what they said. Detected languages in their speech: Indonesian (100%).\n\nIMPORTANT: The user is code-switching (mixing languages). You MUST respond by mixing the same languages naturally, preserving the code-switching pattern. Match their language mixing style.\n\nUser said: \"aku mau buk fly ke jadah minggu depan bisa bantu schedule\"\n\nYour response:",
+        "response": "[Fallback - No API Key] The user said: \"aku mau buk fly ke jadah minggu depan bisa bantu schedule\". A code-switch-preserving response would be generated here with a valid Gemini API key.",
+        "latency_ms": 0,
+        "error": null
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/3ea74e81_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\3ea74e81_response.wav",
+        "latency_ms": 2388,
+        "error": null
+      }
+    },
+    "total_latency_ms": 4708,
+    "status": "success"
+  },
+  {
+    "id": "86d10071",
+    "timestamp": "2026-05-21T20:37:56.083031",
+    "filename": "2301_audio1.wav",
+    "mode": "normalize",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 5.78,
+        "latency_ms": 2159,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 6,
+        "error": null
+      },
+      "llm": {
+        "status": "fallback",
+        "mode": "normalize",
+        "prompt": "You are a helpful, friendly multilingual voice assistant. The user has spoken to you and their speech has been transcribed. Respond conversationally and helpfully to what they said. Detected languages in their speech: Indonesian (100%).\n\nRespond ONLY in Indonesian. Even if the user mixes languages, your entire response must be in Indonesian only.\n\nUser said: \"aku mau buk fly ke jadah minggu depan bisa bantu schedule\"\n\nYour response (in Indonesian):",
+        "response": "[Fallback - No API Key] The user said: \"aku mau buk fly ke jadah minggu depan bisa bantu schedule\". A normalized Indonesian response would be generated here with a valid Gemini API key.",
+        "latency_ms": 0,
+        "error": null
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/86d10071_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\86d10071_response.wav",
+        "latency_ms": 2229,
+        "error": null
+      }
+    },
+    "total_latency_ms": 4402,
+    "status": "success"
+  },
+  {
+    "id": "9303c7f8",
+    "timestamp": "2026-05-21T20:57:07.304159",
+    "filename": "2357_audio06.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Uri Du Regi Transport Minjidah Ilah Madinah Kodan.",
+        "language": "ms",
+        "language_name": "Malay",
+        "duration_seconds": 7.36,
+        "latency_ms": 2576,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "Uri Du Regi Transport Minjidah Ilah Madinah Kodan.",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "Uri Du Regi Transport Minjidah Ilah Madinah Kodan.",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 403,
+        "error": null
+      },
+      "llm": {
+        "status": "fallback",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. First, mentally analyze the intent and context of the user's speech. Then, generate a highly contextual, human-like response as if you are on a live phone call with them. Your response should be direct, empathetic, and spoken naturally. Do not output your internal mental analysis, only output the spoken response.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: The user is code-switching (mixing languages). You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"Uri Du Regi Transport Minjidah Ilah Madinah Kodan.\"\n\nYour response:",
+        "response": "Baik, saya mengerti. Saya akan segera membantu Anda memproses hal tersebut. (Harap masukkan API Key Gemini di Settings agar saya bisa berpikir lebih pintar dan spesifik!)",
+        "latency_ms": 0,
+        "error": null
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/9303c7f8_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\9303c7f8_response.wav",
+        "latency_ms": 2676,
+        "error": null
+      }
+    },
+    "total_latency_ms": 5663,
+    "status": "success"
+  },
+  {
+    "id": "2c8d80d5",
+    "timestamp": "2026-05-21T21:01:34.319675",
+    "filename": "2301_audio1.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 5.78,
+        "latency_ms": 2576,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 399,
+        "error": null
+      },
+      "llm": {
+        "status": "fallback",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. First, mentally analyze the intent and context of the user's speech. Then, generate a highly contextual, human-like response as if you are on a live phone call with them. Your response should be direct, empathetic, and spoken naturally. Do not output your internal mental analysis, only output the spoken response.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: The user is code-switching (mixing languages). You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"aku mau buk fly ke jadah minggu depan bisa bantu schedule\"\n\nYour response:",
+        "response": "Tentu, mari kita atur jadwalnya bersama-sebentar ya. (Harap masukkan API Key Gemini di Settings agar saya bisa berpikir lebih pintar dan spesifik!)",
+        "latency_ms": 0,
+        "error": null
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/2c8d80d5_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\2c8d80d5_response.wav",
+        "latency_ms": 2223,
+        "error": null
+      }
+    },
+    "total_latency_ms": 5246,
+    "status": "success"
+  },
+  {
+    "id": "6457114d",
+    "timestamp": "2026-05-21T21:11:48.597882",
+    "filename": "2301_audio1.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 5.78,
+        "latency_ms": 2153,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 6,
+        "error": null
+      },
+      "llm": {
+        "status": "fallback",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. First, mentally analyze the intent and context of the user's speech. Then, generate a highly contextual, human-like response as if you are on a live phone call with them. Your response should be direct, empathetic, and spoken naturally. Do not output your internal mental analysis, only output the spoken response.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: The user is code-switching (mixing languages). You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"aku mau buk fly ke jadah minggu depan bisa bantu schedule\"\n\nYour response:",
+        "response": "Tentu, mari kita atur jadwalnya bersama-sebentar ya. (Harap masukkan API Key Gemini di Settings agar saya bisa berpikir lebih pintar dan spesifik!)",
+        "latency_ms": 0,
+        "error": "Gemini API error: ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 4.934473978s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 4\n}\n]"
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/6457114d_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\6457114d_response.wav",
+        "latency_ms": 2487,
+        "error": null
+      }
+    },
+    "total_latency_ms": 8704,
+    "status": "success"
+  },
+  {
+    "id": "19c1eec4",
+    "timestamp": "2026-05-21T21:19:45.248444",
+    "filename": "2301_audio1.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 5.78,
+        "latency_ms": 4572,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "aku mau buk fly ke jadah minggu depan bisa bantu schedule",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 479,
+        "error": null
+      },
+      "llm": {
+        "status": "fallback",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. First, mentally analyze the intent and context of the user's speech. Then, generate a highly contextual, human-like response as if you are on a live phone call with them. Your response should be direct, empathetic, and spoken naturally. Do not output your internal mental analysis, only output the spoken response.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: The user is code-switching (mixing languages). You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"aku mau buk fly ke jadah minggu depan bisa bantu schedule\"\n\nYour response:",
+        "response": "Tentu, mari kita atur jadwalnya bersama-sebentar ya. (Harap masukkan API Key Gemini di Settings agar saya bisa berpikir lebih pintar dan spesifik!)",
+        "latency_ms": 0,
+        "error": "Gemini API error: ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 5.750508766s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 5\n}\n]"
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/19c1eec4_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\19c1eec4_response.wav",
+        "latency_ms": 3228,
+        "error": null
+      }
+    },
+    "total_latency_ms": 11914,
+    "status": "success"
+  },
+  {
+    "id": "37851115",
+    "timestamp": "2026-05-21T21:21:52.388385",
+    "filename": "2367_audio18.wav",
+    "mode": "normalize",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "I feel overwhelmed dengan persiapan umrah atipsa derhana.",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 6.55,
+        "latency_ms": 2512,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "I feel overwhelmed dengan persiapan umrah atipsa derhana.",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "I feel overwhelmed dengan persiapan umrah atipsa derhana.",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 403,
+        "error": null
+      },
+      "llm": {
+        "status": "fallback",
+        "mode": "normalize",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. First, mentally analyze the intent and context of the user's speech. Then, generate a highly contextual, human-like response as if you are on a live phone call with them. Your response should be direct, empathetic, and spoken naturally. Do not output your internal mental analysis, only output the spoken response.\nDetected languages in their speech: Indonesian (100%).\n\nRespond ONLY in Indonesian. Make it a natural Indonesian spoken response. Even if the user mixes languages, your entire response must be correctly localized in Indonesian only.\n\nUser said: \"I feel overwhelmed dengan persiapan umrah atipsa derhana.\"\n\nYour response (in Indonesian):",
+        "response": "Tentu, untuk persiapan Umrah, pastikan Anda membawa perlengkapan dokumen dan ibadah. (Harap masukkan API Key Gemini di Settings agar saya bisa berpikir lebih pintar dan spesifik!)",
+        "latency_ms": 0,
+        "error": "Gemini API error: ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 1.356298378s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 1\n}\n]"
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/37851115_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\37851115_response.wav",
+        "latency_ms": 2690,
+        "error": null
+      }
+    },
+    "total_latency_ms": 8734,
+    "status": "success"
+  },
+  {
+    "id": "8abc146f",
+    "timestamp": "2026-05-21T21:36:09.308179",
+    "filename": "2379_audio02.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "aku butuh travel umurah simpel tapi inkut madina fisip",
+        "language": "ms",
+        "language_name": "Malay",
+        "duration_seconds": 4.93,
+        "latency_ms": 4302,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "aku butuh travel umurah simpel tapi inkut madina fisip",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "aku butuh travel umurah simpel tapi inkut madina fisip",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 436,
+        "error": null
+      },
+      "llm": {
+        "status": "fallback",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. First, mentally analyze the intent and context of the user's speech. Then, generate a highly contextual, human-like response as if you are on a live phone call with them. Your response should be direct, empathetic, and spoken naturally. Do not output your internal mental analysis, only output the spoken response.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: The user is code-switching (mixing languages). You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"aku butuh travel umurah simpel tapi inkut madina fisip\"\n\nYour response:",
+        "response": "Baik, saya mengerti. Saya akan segera membantu Anda memproses hal tersebut. [Peringatan: API Key Gemini Anda gagal digunakan (Error: Gemini API error: ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 42.23230832s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 42\n}\n]). Pastikan kuota/limit gratis Anda belum habis di Google AI Studio.]",
+        "latency_ms": 0,
+        "error": "Gemini API error: ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 42.23230832s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 42\n}\n]"
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/8abc146f_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\8abc146f_response.wav",
+        "latency_ms": 39464,
+        "error": null
+      }
+    },
+    "total_latency_ms": 47689,
+    "status": "success"
+  },
+  {
+    "id": "00baac1b",
+    "timestamp": "2026-05-21T21:38:39.168800",
+    "filename": "2379_audio03.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "kan kamu help aku arrange transport dari jadah ke madina",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 6.34,
+        "latency_ms": 2438,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "kan kamu help aku arrange transport dari jadah ke madina",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "kan kamu help aku arrange transport dari jadah ke madina",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 415,
+        "error": null
+      },
+      "llm": {
+        "status": "fallback",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. First, mentally analyze the intent and context of the user's speech. Then, generate a highly contextual, human-like response as if you are on a live phone call with them. Your response should be direct, empathetic, and spoken naturally. Do not output your internal mental analysis, only output the spoken response.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: The user is code-switching (mixing languages). You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"kan kamu help aku arrange transport dari jadah ke madina\"\n\nYour response:",
+        "response": "Baik, saya mengerti. Saya akan segera membantu Anda memproses hal tersebut. [Peringatan: API Key Gemini Anda gagal digunakan (Error: Gemini API error: ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 14.804458008s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 14\n}\n]). Pastikan kuota/limit gratis Anda belum habis di Google AI Studio.]",
+        "latency_ms": 0,
+        "error": "Gemini API error: ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 14.804458008s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 14\n}\n]"
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/00baac1b_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\00baac1b_response.wav",
+        "latency_ms": 37028,
+        "error": null
+      }
+    },
+    "total_latency_ms": 42747,
+    "status": "success"
+  },
+  {
+    "id": "38110440",
+    "timestamp": "2026-05-21T21:42:45.632779",
+    "filename": "2379_audio01.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "aku mau buk fly ke jadah minggu depan, bisa bantu schedule?",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 5.76,
+        "latency_ms": 2494,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "aku mau buk fly ke jadah minggu depan, bisa bantu schedule?",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "aku mau buk fly ke jadah minggu depan bisa bantu schedule?",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 11,
+        "error": null
+      },
+      "llm": {
+        "status": "fallback",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. First, mentally analyze the intent and context of the user's speech. Then, generate a highly contextual, human-like response as if you are on a live phone call with them. Your response should be direct, empathetic, and spoken naturally. Do not output your internal mental analysis, only output the spoken response.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: The user is code-switching (mixing languages). You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"aku mau buk fly ke jadah minggu depan, bisa bantu schedule?\"\n\nYour response:",
+        "response": "Tentu, mari kita atur jadwalnya bersama-sebentar ya. [Peringatan: API Key Gemini Anda gagal digunakan (Error: Gemini API error: ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 11.149454394s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 11\n}\n]). Pastikan kuota/limit gratis Anda belum habis di Google AI Studio.]",
+        "latency_ms": 0,
+        "error": "Gemini API error: ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 11.149454394s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 11\n}\n]"
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/38110440_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\38110440_response.wav",
+        "latency_ms": 37894,
+        "error": null
+      }
+    },
+    "total_latency_ms": 40942,
+    "status": "success"
+  },
+  {
+    "id": "6bf09319",
+    "timestamp": "2026-05-21T21:45:24.624375",
+    "filename": "2379_audio02.wav",
+    "mode": "normalize",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Jacob BETU TENAK KALORushima",
+        "language": "ms",
+        "language_name": "Malay",
+        "duration_seconds": 4.93,
+        "latency_ms": 9487,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "Jacob BETU TENAK KALORushima",
+        "detected_languages": [
+          {
+            "lang": "sw",
+            "name": "Swahili",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "Jacob BETU TENAK KALORushima",
+            "lang": "sw",
+            "name": "Swahili"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 438,
+        "error": null
+      },
+      "llm": {
+        "status": "fallback",
+        "mode": "normalize",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. First, mentally analyze the intent and context of the user's speech. Then, generate a highly contextual, human-like response as if you are on a live phone call with them. Your response should be direct, empathetic, and spoken naturally. Do not output your internal mental analysis, only output the spoken response.\nDetected languages in their speech: Swahili (100%).\n\nRespond ONLY in Swahili. Make it a natural Swahili spoken response. Even if the user mixes languages, your entire response must be correctly localized in Swahili only.\n\nUser said: \"Jacob BETU TENAK KALORushima\"\n\nYour response (in Swahili):",
+        "response": "Baik, saya mengerti. Saya akan segera membantu Anda memproses hal tersebut. [Peringatan: API Key Gemini Anda gagal digunakan (Error: Gemini API error: ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 18.949905758s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 18\n}\n]). Pastikan kuota/limit gratis Anda belum habis di Google AI Studio.]",
+        "latency_ms": 0,
+        "error": "Gemini API error: ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 18.949905758s. [links {\n  description: \"Learn more about Gemini API quotas\"\n  url: \"https://ai.google.dev/gemini-api/docs/rate-limits\"\n}\n, violations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerDayPerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_requests\"\n  quota_id: \"GenerateRequestsPerMinutePerProjectPerModel-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\nviolations {\n  quota_metric: \"generativelanguage.googleapis.com/generate_content_free_tier_input_token_count\"\n  quota_id: \"GenerateContentInputTokensPerModelPerMinute-FreeTier\"\n  quota_dimensions {\n    key: \"model\"\n    value: \"gemini-2.0-flash\"\n  }\n  quota_dimensions {\n    key: \"location\"\n    value: \"global\"\n  }\n}\n, retry_delay {\n  seconds: 18\n}\n]"
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/6bf09319_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\6bf09319_response.wav",
+        "latency_ms": 36782,
+        "error": null
+      }
+    },
+    "total_latency_ms": 52910,
+    "status": "success"
+  },
+  {
+    "id": "361aa06a",
+    "timestamp": "2026-05-21T21:59:48.712244",
+    "filename": "2364_audio06.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Uri Du arranged transport menjet dah ila Madina Gadan.",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 5.8,
+        "latency_ms": 6060,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "Uri Du arranged transport menjet dah ila Madina Gadan.",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "Uri Du arranged transport menjet dah ila Madina Gadan.",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 449,
+        "error": null
+      },
+      "llm": {
+        "status": "success",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. First, mentally analyze the intent and context of the user's speech. Then, generate a highly contextual, human-like response as if you are on a live phone call with them. Your response should be direct, empathetic, and spoken naturally. Do not output your internal mental analysis, only output the spoken response.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: The user is code-switching (mixing languages). You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"Uri Du arranged transport menjet dah ila Madina Gadan.\"\n\nYour response:",
+        "response": "Oh, jadi Uri Du udah arrange transportnya ya? Yang udah menuju ila Madina gadan itu? Oke, bagus itu, jadi udah siap ya perjalanannya.",
+        "latency_ms": 17121,
+        "error": null
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/361aa06a_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\361aa06a_response.wav",
+        "latency_ms": 5641,
+        "error": null
+      }
+    },
+    "total_latency_ms": 31589,
+    "status": "success"
+  },
+  {
+    "id": "9c5542e3",
+    "timestamp": "2026-05-21T22:06:57.137305",
+    "filename": "2366_audio03.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "can you help aku arrange transport dari jadah ke madina tomorong?",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 6.01,
+        "latency_ms": 2491,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "can you help aku arrange transport dari jadah ke madina tomorong?",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "can you help aku arrange transport dari jadah ke madina tomorong?",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 419,
+        "error": null
+      },
+      "llm": {
+        "status": "success",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. The user's speech may be a mixture of up to 3 languages: Indonesian, English, and Arabic. First, mentally analyze the context, intent, and true meaning of what the user is saying, no matter how mixed the languages are. Then, generate a highly contextual, human-like response that directly addresses their intent, as if you are on a live phone call with them. Your response should be empathetic and spoken naturally. Do not output your internal mental analysis, only output the spoken response.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: The user is code-switching (mixing languages). You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"can you help aku arrange transport dari jadah ke madina tomorong?\"\n\nYour response:",
+        "response": "Tentu, aku bisa bantu! Jadi, mau arrange transport dari Jeddah ke Madinah untuk besok, ya? Bisa kasih tahu aku detailnya, seperti jam berapa kira-kira dan untuk berapa orang?",
+        "latency_ms": 9019,
+        "error": null
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/9c5542e3_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\9c5542e3_response.wav",
+        "latency_ms": 3489,
+        "error": null
+      }
+    },
+    "total_latency_ms": 18082,
+    "status": "success"
+  },
+  {
+    "id": "06c2872e",
+    "timestamp": "2026-05-21T22:12:14.775139",
+    "filename": "2379_audio05.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Ya, akhir, Uri Duh Bukfly Ilhajjada, Al-Uzbuh Al-Kadim, hal bisa bantu Ajjda Avdalskajul, Wah Rilatan Mubashirah.",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 11.56,
+        "latency_ms": 3260,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "Ya, akhir, Uri Duh Bukfly Ilhajjada, Al-Uzbuh Al-Kadim, hal bisa bantu Ajjda Avdalskajul, Wah Rilatan Mubashirah.",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "akhir Uri Duh Bukfly Ilhajjada Al-Uzbuh Al-Kadim hal bisa bantu Ajjda Avdalskajul Wah Rilatan Mubashirah.",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 30,
+        "error": null
+      },
+      "llm": {
+        "status": "success",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. The user's speech may be a mixture of up to 3 languages: Indonesian, English, and Arabic. First, mentally analyze the context, intent, and true meaning of what the user is saying, no matter how mixed the languages are. Then, generate a highly contextual, human-like response that directly addresses their intent, as if you are on a live phone call with them. Your response should be empathetic and spoken naturally. Do not output your internal mental analysis, only output the spoken response.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: The user is code-switching (mixing languages). You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"Ya, akhir, Uri Duh Bukfly Ilhajjada, Al-Uzbuh Al-Kadim, hal bisa bantu Ajjda Avdalskajul, Wah Rilatan Mubashirah.\"\n\nYour response:",
+        "response": "Oh, *na'am*, saya mengerti. Jadi Anda ingin *booking flight* Hajj ya, *al-usbuh al-qadim* ini, dan cari *afdal schedule* serta *rihlatun mubashirah*. *Insya Allah*, saya bisa bantu itu.\n\nBisa tolong infokan keberangkatan dari kota mana, dan untuk berapa *person*?",
+        "latency_ms": 14303,
+        "error": null
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/06c2872e_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\06c2872e_response.wav",
+        "latency_ms": 4498,
+        "error": null
+      }
+    },
+    "total_latency_ms": 22113,
+    "status": "success"
+  },
+  {
+    "id": "4842bf29",
+    "timestamp": "2026-05-21T22:25:30.143038",
+    "filename": "2366_audio04.wav",
+    "mode": "normalize",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Explan step by step cara apply bisa saudi dengan benar.",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 5.27,
+        "latency_ms": 2535,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "Explan step by step cara apply bisa saudi dengan benar.",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "Explan step by step cara apply bisa saudi dengan benar.",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 483,
+        "error": null
+      },
+      "llm": {
+        "status": "fallback",
+        "mode": "normalize",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. The user's speech may be a mixture of up to 3 languages: Indonesian, English, and Arabic. First, mentally analyze the context, intent, and true meaning of what the user is saying. Your final output MUST be in strict JSON format with exactly two keys: \"normalized_transcript\" (the user's mixed input perfectly translated/normalized into clear, formal Indonesian), and \"spoken_response\" (your highly contextual, empathetic, human-like spoken response). Do not output markdown, only the raw JSON dictionary.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: Normalize the user's intent into Indonesian. For 'spoken_response', respond ONLY in Indonesian. Make it a natural Indonesian spoken response. Even if the user mixes Indonesian, English, and Arabic, your entire 'spoken_response' must be correctly localized and spoken in Indonesian only.\n\nUser said: \"Explan step by step cara apply bisa saudi dengan benar.\"\n\nJSON Output:",
+        "response": "Baik, saya mengerti. Saya akan segera membantu Anda memproses hal tersebut. [Peringatan: API Key Gemini Anda gagal digunakan (Error: Gemini API error: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}). Pastikan kuota/limit gratis Anda belum habis di Google AI Studio.]",
+        "latency_ms": 0,
+        "error": "Gemini API error: ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+        "normalized_transcript": "Explan step by step cara apply bisa saudi dengan benar."
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/4842bf29_response.wav",
+        "audio_path": "C:\\Users\\LENOVO\\Downloads\\abangg\\NLP\\outputs\\web_audio\\4842bf29_response.wav",
+        "latency_ms": 1074,
+        "error": null
+      }
+    },
+    "total_latency_ms": 12980,
+    "status": "success"
+  },
+  {
+    "id": "aa65288e",
+    "timestamp": "2026-05-24T23:21:46.310414",
+    "filename": "recording_1779639703709.webm",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 0.0,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 80,
+    "status": "stt_failed"
+  },
+  {
+    "id": "127edfa6",
+    "timestamp": "2026-05-24T23:22:37.062766",
+    "filename": "233_audio16.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 5.64,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 15,
+    "status": "stt_failed"
+  },
+  {
+    "id": "523c1ce1",
+    "timestamp": "2026-05-24T23:22:56.838298",
+    "filename": "233_audio16.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 5.64,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 17,
+    "status": "stt_failed"
+  },
+  {
+    "id": "dd44e996",
+    "timestamp": "2026-05-24T23:23:20.615914",
+    "filename": "2325_audio4.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 5.09,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 27,
+    "status": "stt_failed"
+  },
+  {
+    "id": "880e7c18",
+    "timestamp": "2026-05-24T23:26:49.637881",
+    "filename": "233_audio16.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 5.64,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 16,
+    "status": "stt_failed"
+  },
+  {
+    "id": "8a43f016",
+    "timestamp": "2026-05-24T23:27:24.367016",
+    "filename": "2128_audio1.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "error",
+        "transcript": "",
+        "language": "",
+        "language_name": "",
+        "duration_seconds": 8.72,
+        "latency_ms": 0,
+        "error": "FileNotFoundError: [WinError 2] The system cannot find the file specified"
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 19,
+    "status": "stt_failed"
+  },
+  {
+    "id": "8cbcf3cd",
+    "timestamp": "2026-05-24T23:32:52.476444",
+    "filename": "233_audio16.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Teman-teman, saya minta dicarikan hotel di Mekkah dekat Haram dengan anggaran terbatas.",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 5.64,
+        "latency_ms": 4447,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "Guys, aku cari rakhili hotel di Muka Dekat Haram dengan budget terbatas",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "Guys",
+            "lang": "so",
+            "name": "Somali"
+          },
+          {
+            "text": "aku cari rakhili hotel di Muka Dekat Haram dengan budget terbatas",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": true,
+        "latency_ms": 346,
+        "error": null
+      },
+      "llm": {
+        "status": "success",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. The user's speech may be a mixture of up to 3 languages: Indonesian, English, and Arabic. First, mentally analyze the context, intent, and true meaning of what the user is saying. Your final output MUST be in strict JSON format with exactly two keys: \"normalized_transcript\" (the user's mixed input perfectly translated/normalized into clear, formal Indonesian), and \"spoken_response\" (your highly contextual, empathetic, human-like spoken response). Do not output markdown, only the raw JSON dictionary.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: For 'spoken_response', the user is code-switching. You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"Guys, aku cari rakhili hotel di Muka Dekat Haram dengan budget terbatas\"\n\nJSON Output:",
+        "response": "Tentu saja! Saya akan bantu carikan hotel di Mekkah dekat area Haram dengan anggaran terbatas untuk Anda. Untuk bisa memberikan rekomendasi terbaik, boleh saya tahu perkiraan tanggal check-in dan check-out-nya, berapa jumlah orang, dan kisaran budget yang Anda inginkan, guys?",
+        "latency_ms": 7531,
+        "error": null,
+        "normalized_transcript": "Teman-teman, saya minta dicarikan hotel di Mekkah dekat Haram dengan anggaran terbatas."
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/8cbcf3cd_response.mp3",
+        "audio_path": "D:\\Download (2)\\NLP\\NLP\\outputs\\web_audio\\8cbcf3cd_response.mp3",
+        "latency_ms": 3176,
+        "error": null
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 18048,
+    "status": "success"
+  },
+  {
+    "id": "afc31192",
+    "timestamp": "2026-05-24T23:34:11.048090",
+    "filename": "233_audio16.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Saya mencari hotel ekonomis di Mekah, dekat Masjidil Haram, dengan anggaran terbatas.",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 5.64,
+        "latency_ms": 1988,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "Guys, aku cari rakhili hotel di Muka Dekat Haram dengan budget terbatas",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "Guys",
+            "lang": "so",
+            "name": "Somali"
+          },
+          {
+            "text": "aku cari rakhili hotel di Muka Dekat Haram dengan budget terbatas",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": true,
+        "latency_ms": 19,
+        "error": null
+      },
+      "llm": {
+        "status": "success",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. The user's speech may be a mixture of up to 3 languages: Indonesian, English, and Arabic. First, mentally analyze the context, intent, and true meaning of what the user is saying. Your final output MUST be in strict JSON format with exactly two keys: \"normalized_transcript\" (the user's mixed input perfectly translated/normalized into clear, formal Indonesian), and \"spoken_response\" (your highly contextual, empathetic, human-like spoken response). Do not output markdown, only the raw JSON dictionary.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: For 'spoken_response', the user is code-switching. You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"Guys, aku cari rakhili hotel di Muka Dekat Haram dengan budget terbatas\"\n\nJSON Output:",
+        "response": "Oke, Guys, saya paham. Mencari hotel yang affordable di Mekah, dekat Masjidil Haram, dengan budget terbatas itu memang tricky. Bisa tolong beritahu saya perkiraan tanggal menginapnya kapan dan untuk berapa orang?",
+        "latency_ms": 9455,
+        "error": null,
+        "normalized_transcript": "Saya mencari hotel ekonomis di Mekah, dekat Masjidil Haram, dengan anggaran terbatas."
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/afc31192_response.mp3",
+        "audio_path": "D:\\Download (2)\\NLP\\NLP\\outputs\\web_audio\\afc31192_response.mp3",
+        "latency_ms": 3627,
+        "error": null
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 16089,
+    "status": "success"
+  },
+  {
+    "id": "de3c9cd5",
+    "timestamp": "2026-05-24T23:35:31.799377",
+    "filename": "recording_1779640530132.webm",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Ayah dan Ari diretas.",
+        "language": "ko",
+        "language_name": "Korean",
+        "duration_seconds": 0.0,
+        "latency_ms": 5698,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "아빠 아리 と hacked",
+        "detected_languages": [
+          {
+            "lang": "sv",
+            "name": "sv",
+            "confidence": 0.8571
+          },
+          {
+            "lang": "ko",
+            "name": "Korean",
+            "confidence": 0.1429
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "아빠 아리 と hacked",
+            "lang": "sv",
+            "name": "sv"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 39,
+        "error": null
+      },
+      "llm": {
+        "status": "success",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. The user's speech may be a mixture of up to 3 languages: Indonesian, English, and Arabic. First, mentally analyze the context, intent, and true meaning of what the user is saying. Your final output MUST be in strict JSON format with exactly two keys: \"normalized_transcript\" (the user's mixed input perfectly translated/normalized into clear, formal Indonesian), and \"spoken_response\" (your highly contextual, empathetic, human-like spoken response). Do not output markdown, only the raw JSON dictionary.\nDetected languages in their speech: sv (86%), Korean (14%).\n\nIMPORTANT: For 'spoken_response', the user is code-switching. You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"아빠 아리 と hacked\"\n\nJSON Output:",
+        "response": "아빠와 Ari가 hacked 됐다고요? 무슨 일이에요?",
+        "latency_ms": 18223,
+        "error": null,
+        "normalized_transcript": "Ayah dan Ari diretas."
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/de3c9cd5_response.mp3",
+        "audio_path": "D:\\Download (2)\\NLP\\NLP\\outputs\\web_audio\\de3c9cd5_response.mp3",
+        "latency_ms": 399,
+        "error": null
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 25344,
+    "status": "success"
+  },
+  {
+    "id": "3e675170",
+    "timestamp": "2026-05-24T23:40:01.080007",
+    "filename": "2128_audio3.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Bisakah Anda membantu saya mengatur transportasi dari CEDA ke Maninab besok?",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 4.54,
+        "latency_ms": 5106,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "Can you help aku orange transport dari CEDA ke Maninab tomorrow?",
+        "detected_languages": [
+          {
+            "lang": "en",
+            "name": "English",
+            "confidence": 0.7143
+          },
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 0.2857
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "Can you help aku orange transport dari CEDA ke Maninab tomorrow?",
+            "lang": "en",
+            "name": "English"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 332,
+        "error": null
+      },
+      "llm": {
+        "status": "success",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. The user's speech may be a mixture of up to 3 languages: Indonesian, English, and Arabic. First, mentally analyze the context, intent, and true meaning of what the user is saying. Your final output MUST be in strict JSON format with exactly two keys: \"normalized_transcript\" (the user's mixed input perfectly translated/normalized into clear, formal Indonesian), and \"spoken_response\" (your highly contextual, empathetic, human-like spoken response). Do not output markdown, only the raw JSON dictionary.\nDetected languages in their speech: English (71%), Indonesian (29%).\n\nIMPORTANT: For 'spoken_response', the user is code-switching. You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"Can you help aku orange transport dari CEDA ke Maninab tomorrow?\"\n\nJSON Output:",
+        "response": "Oh, certainly! Jadi, Anda mau arrange transport dari CEDA ke Maninab for tomorrow, ya? I can definitely help you with that. Untuk jam berapa kira-kira?",
+        "latency_ms": 7383,
+        "error": null,
+        "normalized_transcript": "Bisakah Anda membantu saya mengatur transportasi dari CEDA ke Maninab besok?"
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/3e675170_response.mp3",
+        "audio_path": "D:\\Download (2)\\NLP\\NLP\\outputs\\web_audio\\3e675170_response.mp3",
+        "latency_ms": 2376,
+        "error": null
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 17564,
+    "status": "success"
+  },
+  {
+    "id": "46493083",
+    "timestamp": "2026-05-24T23:41:01.259238",
+    "filename": "2128_audio3.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Tidak bisa, ya.",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 4.54,
+        "latency_ms": 6759,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "cannot iaaaa",
+        "detected_languages": [
+          {
+            "lang": "so",
+            "name": "Somali",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "cannot iaaaa",
+            "lang": "so",
+            "name": "Somali"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 14,
+        "error": null
+      },
+      "llm": {
+        "status": "success",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. The user's speech may be a mixture of up to 3 languages: Indonesian, English, and Arabic. First, mentally analyze the context, intent, and true meaning of what the user is saying. Your final output MUST be in strict JSON format with exactly two keys: \"normalized_transcript\" (the user's mixed input perfectly translated/normalized into clear, formal Indonesian), and \"spoken_response\" (your highly contextual, empathetic, human-like spoken response). Do not output markdown, only the raw JSON dictionary.\nDetected languages in their speech: Somali (100%).\n\nIMPORTANT: For 'spoken_response', the user is code-switching. You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"cannot iaaaa\"\n\nJSON Output:",
+        "response": "Oh, tidak bisa ya? Is there something I can help you with regarding that?",
+        "latency_ms": 10915,
+        "error": null,
+        "normalized_transcript": "Tidak bisa, ya."
+      },
+      "tts": {
+        "status": "error",
+        "audio_url": "",
+        "audio_path": "",
+        "latency_ms": 0,
+        "error": "ValueError: Language not supported: so"
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 18674,
+    "status": "partial"
+  },
+  {
+    "id": "56c9cd9d",
+    "timestamp": "2026-05-24T23:41:57.662565",
+    "filename": "2479_audio15.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Tentu, saya akan bantu buatkan daftar persiapan umrah yang lengkap, termasuk barang-barang wajib.",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 5.7,
+        "latency_ms": 1846,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "tolong buat checklist per siapan umga termasuk barang wajib di bawah",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "tolong buat checklist per siapan umga termasuk barang wajib di bawah",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 8,
+        "error": null
+      },
+      "llm": {
+        "status": "success",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. The user's speech may be a mixture of up to 3 languages: Indonesian, English, and Arabic. First, mentally analyze the context, intent, and true meaning of what the user is saying. Your final output MUST be in strict JSON format with exactly two keys: \"normalized_transcript\" (the user's mixed input perfectly translated/normalized into clear, formal Indonesian), and \"spoken_response\" (your highly contextual, empathetic, human-like spoken response). Do not output markdown, only the raw JSON dictionary.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: For 'spoken_response', the user is code-switching. You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"tolong buat checklist per siapan umga termasuk barang wajib di bawah\"\n\nJSON Output:",
+        "response": "Tentu, saya akan bantu siapkan daftar persiapan umrah yang lengkap untuk Anda, termasuk semua barang wajib yang perlu dibawa. Ini akan sangat membantu perjalanan ibadah Anda.",
+        "latency_ms": 5498,
+        "error": null,
+        "normalized_transcript": "Tentu, saya akan bantu buatkan daftar persiapan umrah yang lengkap, termasuk barang-barang wajib."
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/56c9cd9d_response.mp3",
+        "audio_path": "D:\\Download (2)\\NLP\\NLP\\outputs\\web_audio\\56c9cd9d_response.mp3",
+        "latency_ms": 1418,
+        "error": null
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 9864,
+    "status": "success"
+  },
+  {
+    "id": "07679414",
+    "timestamp": "2026-05-24T23:47:07.549715",
+    "filename": "2326_audio04.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Jelaskan langkah-langkah cara mengajukan Visa Saudi dengan benar.",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 4.46,
+        "latency_ms": 2125,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "Explan step-step cara aplai Visa saudi dengan benar.",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "Explan step-step cara aplai Visa saudi dengan benar.",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 360,
+        "error": null
+      },
+      "llm": {
+        "status": "success",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. The user's speech may be a mixture of up to 3 languages: Indonesian, English, and Arabic. First, mentally analyze the context, intent, and true meaning of what the user is saying. Your final output MUST be in strict JSON format with exactly two keys: \"normalized_transcript\" (A direct, exact translation of the user's input into clear, formal Indonesian. DO NOT answer or reply to the user here. Just translate what the user said.), and \"spoken_response\" (Your actual answer/reply to the user. Make it highly contextual, empathetic, and human-like). Do not output markdown, only the raw JSON dictionary.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: For 'spoken_response', the user is code-switching. You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"Explan step-step cara aplai Visa saudi dengan benar.\"\n\nJSON Output:",
+        "response": "Tentu, saya bisa bantu jelaskan *step-by-step* cara *apply* Visa Saudi dengan benar. Untuk jenis visa apa ya yang ingin Anda ajukan? Misalnya, apakah untuk turis, umrah, atau tujuan lainnya?",
+        "latency_ms": 6399,
+        "error": null,
+        "normalized_transcript": "Jelaskan langkah-langkah cara mengajukan Visa Saudi dengan benar."
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/07679414_response.mp3",
+        "audio_path": "D:\\Download (2)\\NLP\\NLP\\outputs\\web_audio\\07679414_response.mp3",
+        "latency_ms": 2663,
+        "error": null
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 14205,
+    "status": "success"
+  },
+  {
+    "id": "4ffaf124",
+    "timestamp": "2026-05-24T23:48:28.406565",
+    "filename": "2128_audio1.wav",
+    "mode": "preserve",
+    "stages": {
+      "stt": {
+        "status": "success",
+        "transcript": "Ya, baik. Saya ingin memesan penerbangan ke Jeddah untuk minggu depan. Bisakah Anda membantu menemukan jadwal terbaik dan yang langsung serta murah?",
+        "language": "id",
+        "language_name": "Indonesian",
+        "duration_seconds": 8.72,
+        "latency_ms": 2731,
+        "error": null
+      },
+      "processing": {
+        "status": "success",
+        "normalized_text": "Ya, al-Key. Puri du bok flag ilajeda al-usbual kadim, hal bisa bantu ajjda avdol sekedul war, warih hatan mubas yurah.",
+        "detected_languages": [
+          {
+            "lang": "id",
+            "name": "Indonesian",
+            "confidence": 1.0
+          }
+        ],
+        "code_switching_segments": [
+          {
+            "text": "al-Key. Puri du bok flag ilajeda al-usbual kadim hal bisa bantu ajjda avdol sekedul war warih hatan mubas yurah.",
+            "lang": "id",
+            "name": "Indonesian"
+          }
+        ],
+        "is_code_switched": false,
+        "latency_ms": 37,
+        "error": null
+      },
+      "llm": {
+        "status": "success",
+        "mode": "preserve",
+        "prompt": "You are a highly capable, friendly, and natural conversational voice assistant. The user's speech may be a mixture of up to 3 languages: Indonesian, English, and Arabic. First, mentally analyze the context, intent, and true meaning of what the user is saying. Your final output MUST be in strict JSON format with exactly two keys: \"normalized_transcript\" (A direct, exact translation of the user's input into clear, formal Indonesian. DO NOT answer or reply to the user here. Just translate what the user said.), and \"spoken_response\" (Your actual answer/reply to the user. Make it highly contextual, empathetic, and human-like). Do not output markdown, only the raw JSON dictionary.\nDetected languages in their speech: Indonesian (100%).\n\nIMPORTANT: For 'spoken_response', the user is code-switching. You MUST respond by mixing the same languages naturally, preserving the code-switching pattern seamlessly just like they did.\n\nUser said: \"Ya, al-Key. Puri du bok flag ilajeda al-usbual kadim, hal bisa bantu ajjda avdol sekedul war, warih hatan mubas yurah.\"\n\nJSON Output:",
+        "response": "Okay, jadi Anda ingin book flight ke Jeddah untuk al-usbual al-qadim, ya? Bisakah saya bantu carikan avdol schedule yang mubasyir dan murah sesuai permintaan Anda?",
+        "latency_ms": 25817,
+        "error": null,
+        "normalized_transcript": "Ya, baik. Saya ingin memesan penerbangan ke Jeddah untuk minggu depan. Bisakah Anda membantu menemukan jadwal terbaik dan yang langsung serta murah?"
+      },
+      "tts": {
+        "status": "success",
+        "audio_url": "/outputs/web_audio/4ffaf124_response.mp3",
+        "audio_path": "D:\\Download (2)\\NLP\\NLP\\outputs\\web_audio\\4ffaf124_response.mp3",
+        "latency_ms": 1480,
+        "error": null
+      }
+    },
+    "evaluation_metrics": {
+      "stt_wer": null,
+      "stt_cer": null,
+      "llm_response_quality": null,
+      "tts_naturalness": null,
+      "overall_intelligibility": null
+    },
+    "total_latency_ms": 31134,
+    "status": "success"
+  }
+]

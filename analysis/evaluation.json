@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-05-21T20:12:42.970924",
+  "total_files": 561,
+  "summary": {
+    "success": 561,
+    "partial": 0,
+    "stt_failed": 0,
+    "empty_transcript": 0,
+    "error": 0
+  },
+  "stt_stats": {
+    "avg_latency_ms": 2077,
+    "languages_detected": {
+      "id": 512,
+      "ms": 39,
+      "ar": 4,
+      "en": 2,
+      "tl": 3,
+      "ml": 1
+    }
+  },
+  "llm_stats": {
+    "avg_latency_ms": 0,
+    "modes_used": {
+      "preserve": 561
+    },
+    "fallback_count": 561
+  },
+  "tts_stats": {
+    "avg_latency_ms": 958,
+    "success_count": 561,
+    "failure_count": 0
+  },
+  "overall": {
+    "avg_total_latency_ms": 3052,
+    "total_duration_seconds": 1712.21
+  }
+}

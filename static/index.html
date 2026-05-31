@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <div class="app-container">
+        <header class="header">
+            <div class="header-content">
+                <h1>Voice AI</h1>
+                <p class="subtitle">Speech-to-Speech Translation Pipeline</p>
+            </div>
+            <button class="settings-trigger" onclick="toggleSettings()" id="settingsToggle" title="Settings">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15a3 3 0 100-6 3 3 0 000 6z"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06a1.65 1.65 0 00.33-1.82V15a1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06a1.65 1.65 0 001.82.33H9a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06a1.65 1.65 0 00-.33 1.82V9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+            </button>
+        </header>
+
+        <div class="settings-panel" id="settingsPanel">
+            <div class="settings-content" id="settingsContent">
+                <div class="bento-row">
+                    <div class="setting-item">
+                        <label for="geminiKey">Gemini API Key</label>
+                        <div class="input-group">
+                            <input type="password" id="geminiKey" placeholder="Enter API key...">
+                            <button class="btn-icon" onclick="toggleKeyVisibility()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></button>
+                        </div>
+                    </div>
+                    <div class="setting-item">
+                        <label for="targetLang">Target Language</label>
+                        <select id="targetLang">
+                            <option value="en">English</option>
+                            <option value="id">Indonesian</option>
+                            <option value="ar">Arabic</option>
+                            <option value="zh-cn">Chinese</option>
+                            <option value="ja">Japanese</option>
+                            <option value="ko">Korean</option>
+                            <option value="fr">French</option>
+                            <option value="es">Spanish</option>
+                            <option value="de">German</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="error-card hidden" id="errorCard">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <span id="errorMessage"></span>
+        </div>
+
+        <!-- Input Section -->
+        <section class="bento-container input-bento">
+            <div class="bento-card record-card">
+                <button class="record-btn" id="recordBtn" onclick="toggleRecording()">
+                    <div class="record-ring" id="recordPulse"></div>
+                    <svg id="micIcon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+                    <svg id="stopIcon" class="hidden" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>
+                </button>
+                <div class="record-info">
+                    <span id="recordLabel">Record Audio</span>
+                    <span id="recordTimer" class="hidden">00:00</span>
+                </div>
+            </div>
+
+            <div class="bento-card upload-card">
+                <label id="uploadArea" class="upload-area" for="fileInput">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    <span>Upload File</span>
+                    <small>.wav, .mp3, .m4a</small>
+                </label>
+                <input type="file" id="fileInput" accept="audio/*" class="hidden" onchange="handleFileUpload(event)">
+            </div>
+            
+            <div class="bento-card playback-card hidden" id="fileInfo">
+                <div class="playback-header">
+                    <span id="fileName" class="file-name"></span>
+                    <button class="btn-clear" onclick="clearAudio()">&times;</button>
+                </div>
+                <audio id="inputAudioPlayer" class="hidden" controls></audio>
+            </div>
+
+            <button class="process-btn" id="processBtn" onclick="processAudio()" disabled>
+                <span>Process Audio</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+        </section>
+
+        <!-- Pipeline -->
+        <section class="bento-card pipeline-section hidden" id="pipelineSection">
+            <div class="pipeline-stages">
+                <div class="pipeline-stage" id="stage-stt">STT</div>
+                <div class="connector"></div>
+                <div class="pipeline-stage" id="stage-processing">Process</div>
+                <div class="connector"></div>
+                <div class="pipeline-stage" id="stage-llm">LLM</div>
+                <div class="connector"></div>
+                <div class="pipeline-stage" id="stage-tts">TTS</div>
+            </div>
+            <p id="pipelineStatus"></p>
+        </section>
+
+        <!-- Results Bento -->
+        <section class="bento-container results-bento hidden" id="resultsSection">
+            <!-- Transcript -->
+            <div class="bento-card result-card col-span-2" id="resultTranscript">
+                <div class="card-header">
+                    <h3>Transcript</h3>
+                    <div class="header-badges">
+                        <span class="badge" id="sttLanguage"></span>
+                        <span class="latency" id="sttLatency"></span>
+                    </div>
+                </div>
+                <p class="card-text" id="transcriptText"></p>
+            </div>
+
+            <!-- AI Response -->
+            <div class="bento-card result-card col-span-2" id="resultLLM">
+                <div class="card-header">
+                    <h3>AI Response</h3>
+                    <div class="header-badges">
+                        <span class="badge hidden" id="llmMode"></span>
+                        <span class="latency" id="llmLatency"></span>
+                    </div>
+                </div>
+                <p class="card-text text-accent" id="llmResponseText"></p>
+            </div>
+
+            <!-- Audio Output -->
+            <div class="bento-card result-card col-span-1" id="resultAudio">
+                <div class="card-header">
+                    <h3>Audio Output</h3>
+                    <span class="latency" id="ttsLatency"></span>
+                </div>
+                <div class="audio-wrapper">
+                    <audio id="responseAudioPlayer" controls class="hidden"></audio>
+                </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="bento-card result-card col-span-1" id="resultLanguages">
+                <div class="card-header">
+                    <h3>Languages</h3>
+                    <span class="latency" id="procLatency"></span>
+                </div>
+                <div class="tags-container" id="languageTags"></div>
+                <div class="cs-container" id="codeSwitchSegments"></div>
+            </div>
+
+            <!-- Performance -->
+            <div class="bento-card result-card col-span-2 latency-card" id="resultLatency">
+                <div class="card-header">
+                    <h3>Pipeline Latency</h3>
+                </div>
+                <div class="latency-bars" id="latencyBars"></div>
+            </div>
+        </section>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
